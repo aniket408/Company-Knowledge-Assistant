@@ -1,0 +1,10 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34
+streamlit>=1.42
+openai>=2.0
+sentence-transformers>=3.4
+chromadb>=1.0
+pypdf>=5.3
+python-multipart>=0.0.20
+python-dotenv>=1.0
+requests>=2.32
